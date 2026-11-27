@@ -1,0 +1,316 @@
+/* @theme droidkaigi-pop-dark */
+@import 'default';
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap');
+
+:root {
+  --bg-base: #0f1221;
+  --bg-surface: #181d34;
+  --bg-card: rgba(29, 36, 64, 0.85);
+  --bg-code: #0b0e1a;
+  --text-main: #f3f6ff;
+  --text-muted: #a6b1d0;
+  --accent-droid: #3ddc84;
+  --accent-kotlin: #a855f7;
+  --accent-swift: #ff6b4a;
+  --accent-cyan: #38bdf8;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+}
+
+section {
+  background-color: var(--bg-base);
+  background-image:
+    radial-gradient(circle at 88% 12%, rgba(168, 85, 247, 0.22), transparent 36%),
+    radial-gradient(circle at 12% 90%, rgba(61, 220, 132, 0.16), transparent 38%),
+    radial-gradient(circle at 82% 86%, rgba(255, 107, 74, 0.14), transparent 32%);
+  color: var(--text-main);
+  font-family: 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', sans-serif;
+  font-size: 25px;
+  line-height: 1.55;
+  padding: 58px 66px 64px;
+  justify-content: flex-start;
+  position: relative;
+}
+
+/* Top gradient accent bar (Slide Master) */
+section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 7px;
+  background: linear-gradient(90deg, var(--accent-kotlin), var(--accent-swift), var(--accent-droid));
+}
+
+/* Slide Master Footer */
+footer {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  left: 66px;
+  bottom: 22px;
+  opacity: 0.85;
+}
+
+/* Page Number Pill */
+section::after {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 14px;
+  right: 48px;
+  bottom: 18px;
+}
+
+/* Headings */
+h1 {
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 1.38em;
+  font-weight: 800;
+  margin-top: 0;
+  margin-bottom: 0.55em;
+  padding-bottom: 0.22em;
+  border-bottom: 2px solid rgba(168, 85, 247, 0.45);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h3 {
+  color: var(--accent-cyan);
+  font-size: 0.96em;
+  font-weight: 800;
+  margin: 0.4em 0 0.3em;
+}
+
+strong {
+  color: var(--accent-droid);
+  font-weight: 800;
+}
+
+a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(56, 189, 248, 0.6);
+}
+
+/* Lists */
+ul, ol {
+  margin: 0.25em 0 0.4em;
+}
+
+li {
+  margin-bottom: 0.3em;
+}
+
+li::marker {
+  color: var(--accent-swift);
+  font-weight: 800;
+}
+
+/* Inline code */
+code {
+  background: rgba(168, 85, 247, 0.18);
+  border: 1px solid rgba(168, 85, 247, 0.32);
+  border-radius: 7px;
+  color: #e9d5ff;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78em;
+  padding: 0.1em 0.4em;
+}
+
+/* Code blocks */
+pre {
+  background: var(--bg-code);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  font-size: 0.68em;
+  line-height: 1.42;
+  margin: 0.35em 0;
+  padding: 14px 18px;
+}
+
+pre code {
+  background: transparent;
+  border: none;
+  color: #e2e8f0;
+  font-size: 1em;
+  padding: 0;
+}
+
+/* Blockquote */
+blockquote {
+  background: rgba(61, 220, 132, 0.1);
+  border-left: 5px solid var(--accent-droid);
+  border-radius: 0 12px 12px 0;
+  color: #dffef0;
+  font-size: 0.85em;
+  margin: 0.6em 0;
+  padding: 12px 18px;
+}
+
+/* Tables */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  font-size: 0.78em;
+  width: 100%;
+  margin: 0.4em 0;
+}
+
+table th {
+  background: linear-gradient(90deg, rgba(168, 85, 247, 0.38), rgba(56, 189, 248, 0.32));
+  color: #ffffff;
+  font-weight: 800;
+  padding: 12px 16px;
+  border: none;
+}
+
+table td {
+  background: rgba(24, 29, 52, 0.88);
+  color: var(--text-main);
+  padding: 11px 16px;
+  border-top: 1px solid var(--border-subtle);
+  border-left: none;
+  border-right: none;
+}
+
+table tr:nth-child(even) td {
+  background: rgba(31, 38, 68, 0.88);
+}
+
+/* Utility Layouts (Pop Cards & Columns) */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.card-kotlin {
+  border-top: 4px solid var(--accent-kotlin);
+}
+
+.card-swift {
+  border-top: 4px solid var(--accent-swift);
+}
+
+.card-droid {
+  border-top: 4px solid var(--accent-droid);
+}
+
+.pill {
+  display: inline-block;
+  border-radius: 999px;
+  font-size: 0.66em;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 4px 14px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.pill-droid {
+  background: rgba(61, 220, 132, 0.2);
+  color: var(--accent-droid);
+  border: 1px solid rgba(61, 220, 132, 0.5);
+}
+
+.pill-kotlin {
+  background: rgba(168, 85, 247, 0.22);
+  color: #d8b4fe;
+  border: 1px solid rgba(168, 85, 247, 0.55);
+}
+
+.pill-swift {
+  background: rgba(255, 107, 74, 0.22);
+  color: #ffb4a2;
+  border: 1px solid rgba(255, 107, 74, 0.55);
+}
+
+/* ==========================================================================
+   Slide Master Variant: Title Slide (`lead`)
+   ========================================================================== */
+section.lead {
+  justify-content: center;
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(168, 85, 247, 0.34), transparent 42%),
+    radial-gradient(circle at 82% 24%, rgba(255, 107, 74, 0.26), transparent 38%),
+    radial-gradient(circle at 55% 88%, rgba(61, 220, 132, 0.22), transparent 42%);
+}
+
+section.lead h1 {
+  font-size: 2.25em;
+  margin: 0.25em 0 0.2em;
+  background: linear-gradient(95deg, #ffffff 10%, #d8b4fe 55%, #3ddc84 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+section.lead h2 {
+  border-bottom: none;
+  color: #e2e8f0;
+  font-size: 1.18em;
+  font-weight: 700;
+  margin-bottom: 0.8em;
+  padding-bottom: 0;
+}
+
+section.lead::after {
+  display: none;
+}
+
+/* ==========================================================================
+   Slide Master Variant: Demo Slide (`demo`)
+   ========================================================================== */
+section.demo {
+  padding-right: 40px;
+}
+
+section.demo img {
+  border-radius: 26px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+}
+
+/* ==========================================================================
+   Slide Master Variant: Ending Slide (`ending`)
+   ========================================================================== */
+section.ending {
+  justify-content: center;
+}
+
+section.ending h2 {
+  font-size: 1.55em;
+  border-bottom-color: rgba(61, 220, 132, 0.55);
+}
+
